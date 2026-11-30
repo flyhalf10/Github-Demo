@@ -5,3 +5,5 @@ def fib(n):
 
 for i in range(7):
     print(fib(i), end=" ")
+
+# range(7) should print 0 1 1 2 3 5 8
