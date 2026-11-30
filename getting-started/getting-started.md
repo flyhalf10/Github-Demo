@@ -1,7 +1,7 @@
 # 1. Create a new repository
 Form groups of 2-4 and have one group member create a new repository using the green "use this template" button on the homepage of this repo.
 
-# 2. Add colaborators
+# 2. Add collaborators
 Repository creator should add the rest of the group members to the new repository(in settings)
 
 # 3. Clone the repository
