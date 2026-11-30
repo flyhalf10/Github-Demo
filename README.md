@@ -52,3 +52,5 @@ Git installed on your computer.
 
 A code editor, such as VS Code.
 
+If you have completed these steps, proceed to the getting started folder.
+
